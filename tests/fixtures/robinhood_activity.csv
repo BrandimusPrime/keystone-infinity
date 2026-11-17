@@ -1,0 +1,7 @@
+Activity Date,Process Date,Settle Date,Instrument,Description,Trans Code,Quantity,Price,Amount
+11/16/2026,11/16/2026,11/17/2026,BTC,BTC market buy,Buy,0.01,"$65,010.00","-$650.10"
+11/16/2026,11/16/2026,11/16/2026,ETH,ETH market sell,Sell,0.5,"$1,832.00",$916.00
+11/15/2026,11/15/2026,11/15/2026,,Margin interest,MINT,,,"-$1.25"
+11/14/2026,11/14/2026,11/15/2026,BTC Mini,Micro Bitcoin futures buy,Buy,1,"$65,100.00","-$1,200.00"
+11/14/2026,11/14/2026,11/14/2026,ETH-PERP,ETH perpetual buy,Buy,2,"$1,840.00","-$3,680.00"
+11/13/2026,11/13/2026,11/13/2026,,ACH deposit,ACH,,,$500.00

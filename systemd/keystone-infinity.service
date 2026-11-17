@@ -1,0 +1,15 @@
+[Unit]
+Description=Keystone Infinity market recorder
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/keystone-infinity serve
+WorkingDirectory=%h/.local/share/keystone-infinity
+Restart=on-failure
+RestartSec=3
+Environment=KEYSTONE_CONFIG=%h/.config/keystone-infinity/config.json
+
+[Install]
+WantedBy=default.target

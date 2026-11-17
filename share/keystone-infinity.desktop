@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Keystone Infinity
+GenericName=Market recorder
+Comment=Hydro Infinity visualizer for Coinbase and Robinhood actions on Keystone
+Exec=xdg-open http://127.0.0.1:4747
+Icon=keystone-infinity
+Terminal=false
+Categories=Office;Finance;Network;
+StartupNotify=false

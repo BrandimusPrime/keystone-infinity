@@ -1,0 +1,5 @@
+ID,Timestamp,Transaction Type,Asset,Quantity Transacted,Price Currency,Price at Transaction,Subtotal,Total (inclusive of fees and/or spread),Fees and/or Spread,Notes
+a1,2026-11-16T15:04:00Z,Advanced Trade Buy,BTC,0.02,USD,64990.00,1299.80,1302.10,2.30,BTC-USD
+a2,2026-11-16T16:10:00Z,Advanced Trade Sell,ETH,0.4,USD,1831.00,732.40,731.10,1.30,ETH-USD
+a3,2026-11-16T17:00:00Z,Advanced Trade Buy,BTC,1,USD,65020.00,65020.00,65025.00,5.00,BIP-20DEC30-CDE
+r1,2026-11-16T18:00:00Z,Rewards Income,BTC,0.00001,USD,65000.00,0.65,0.65,0,reward

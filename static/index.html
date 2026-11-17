@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keystone Infinity</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="frame">
+  <header>
+    <div class="brand">
+      <p class="kicker" id="host">KEYSTONE</p>
+      <h1>Keystone Infinity</h1>
+      <p class="swarm">Hydro Infinity fleet · records only · does not trade</p>
+    </div>
+    <div class="pills" id="pills"></div>
+  </header>
+  <div class="stage">
+    <div class="sea">
+      <canvas id="sea"></canvas>
+      <div id="labels"></div>
+      <p class="mark">∞</p>
+    </div>
+    <aside>
+      <div class="aside-head">
+        <h2>Ledger</h2>
+        <span id="count">0</span>
+      </div>
+      <form id="record">
+        <select name="venue" aria-label="venue">
+          <option value="coinbase">coinbase</option>
+          <option value="robinhood">robinhood</option>
+        </select>
+        <select name="market" aria-label="market">
+          <option value="crypto">crypto</option>
+          <option value="perp">perp</option>
+          <option value="futures">futures</option>
+          <option value="margin">margin</option>
+        </select>
+        <input name="symbol" placeholder="BTC" required>
+        <select name="side" aria-label="side">
+          <option>buy</option>
+          <option>sell</option>
+          <option>long</option>
+          <option>short</option>
+          <option>interest</option>
+          <option>funding</option>
+        </select>
+        <input name="qty" placeholder="qty" inputmode="decimal">
+        <input name="price" placeholder="price" inputmode="decimal">
+        <button type="submit">Record</button>
+      </form>
+      <div id="drop">Drop a Robinhood or Coinbase CSV</div>
+      <ol id="ledger"></ol>
+      <p class="foot" id="foot"></p>
+    </aside>
+  </div>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
